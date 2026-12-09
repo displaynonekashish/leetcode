@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2089-find-target-indices-after-sorting-array](https://github.com/displaynonekashish/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/displaynonekashish/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/displaynonekashish/leetcode/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/displaynonekashish/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/displaynonekashish/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/displaynonekashish/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/displaynonekashish/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/displaynonekashish/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/displaynonekashish/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/displaynonekashish/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2301-match-substring-after-replacement](https://github.com/displaynonekashish/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/displaynonekashish/leetcode/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/displaynonekashish/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/displaynonekashish/leetcode/tree/master/3498-reverse-degree-of-a-string) |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/displaynonekashish/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/displaynonekashish/leetcode/tree/master/2301-match-substring-after-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -198,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1202-smallest-string-with-swaps](https://github.com/displaynonekashish/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/displaynonekashish/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/displaynonekashish/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/displaynonekashish/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/displaynonekashish/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/displaynonekashish/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/displaynonekashish/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
